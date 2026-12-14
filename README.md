@@ -7,7 +7,7 @@ Telecommunication Engineering student at Government College of Engineering, Nagp
 
 | Certificate | Issued by | Date | View |
 |-------------|-----------|------|------|
-| Certificate name | Organisation | Month Year | [Open](file-name.pdf) |
+| Embedded System with 8051 Microcontroller | EFY Training Institute | August 2024 | Embedded System Using 8051 Microcontroller.jpeg |
 | Certificate name | Organisation | Month Year | [Open](file-name.jpg) |
 
 ## How to use
